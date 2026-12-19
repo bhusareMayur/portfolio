@@ -690,7 +690,7 @@
         </div>
       </section>
 
-      <section id="opensource">
+<section id="opensource">
   <div class="container">
 
     <div class="content-section-heading mb-5" data-aos="fade-down">
@@ -699,6 +699,170 @@
 
     <div class="row justify-content-center">
 
+      <!-- Grafana Tempo -->
+      <div class="col-md-10 mb-4" data-aos="fade-down">
+        <div class="experience-card">
+
+          <h5 class="mb-2">
+            Open Source Contributor -
+            <span style="color: rgb(157, 52, 255);">Grafana Tempo</span>
+          </h5>
+
+          <p class="text-muted mb-3">
+            PR #8613 (Merged)
+          </p>
+
+          <p>
+            Fixed silent storage and read error masking in Grafana Tempo's
+            <strong>Parquet multi-block iterators</strong> (vparquet5 and vparquet4),
+            preventing underlying read errors from being hidden as io.EOF.
+          </p>
+
+          <ul class="exp-list">
+            <li>Updated bookmark.done and MultiBlockIterator.done to return (bool, error) so io.EOF continues to signal exhaustion while non-io.EOF errors propagate directly from Next.</li>
+            <li>Extended the fix across both vparquet5 and vparquet4 following maintainer review (stoewer), and merged into grafana:main with signed commits.</li>
+            <li>Added unit tests covering single-bookmark, last-active-bookmark, and concurrent-bookmark failures on peekNextID and Next, plus normal exhaustion with util.ErrUnsupported.</li>
+          </ul>
+
+          <div style="margin-top: 20px;">
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/grafana/tempo"
+              style="text-decoration: none; display: inline-block; text-align: center; margin-right: 30px;">
+
+              <i class="fab fa-github" style="font-size: 34px;"></i><br>
+              <small>GitHub</small>
+
+            </a>
+
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/grafana/tempo/pull/8613"
+              style="text-decoration: none; display: inline-block; text-align: center;">
+
+              <i class="fas fa-code-branch" style="font-size: 34px;"></i><br>
+              <small>PR #8613</small>
+
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Supabase Terraform Provider -->
+      <div class="col-md-10 mb-4" data-aos="fade-down">
+        <div class="experience-card">
+
+          <h5 class="mb-2">
+            Open Source Contributor -
+            <span style="color: rgb(157, 52, 255);">Supabase Terraform Provider</span>
+          </h5>
+
+          <p class="text-muted mb-3">
+            PR #492 &amp; PR #352 (Merged)
+          </p>
+
+          <p>
+            Contributed Go bug fixes, configuration validation, and test coverage to the
+            <strong>Supabase Terraform Provider</strong>.
+          </p>
+
+          <ul class="exp-list">
+            <li>PR #492: Fixed supabase_settings.network CIDR state drift using canonical prefix matching, plan-time ValidateConfig diagnostics, and acceptance tests.</li>
+            <li>PR #352: Contributed endpoint validation, whitespace normalization, diagnostics, and regression tests for SUPABASE_API_ENDPOINT.</li>
+          </ul>
+
+          <div style="margin-top: 20px;">
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/supabase/terraform-provider-supabase"
+              style="text-decoration: none; display: inline-block; text-align: center; margin-right: 30px;">
+
+              <i class="fab fa-github" style="font-size: 34px;"></i><br>
+              <small>GitHub</small>
+
+            </a>
+
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/supabase/terraform-provider-supabase/pull/492"
+              style="text-decoration: none; display: inline-block; text-align: center; margin-right: 30px;">
+
+              <i class="fas fa-code-branch" style="font-size: 34px;"></i><br>
+              <small>PR #492</small>
+
+            </a>
+
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/supabase/terraform-provider-supabase/pull/352"
+              style="text-decoration: none; display: inline-block; text-align: center;">
+
+              <i class="fas fa-code-branch" style="font-size: 34px;"></i><br>
+              <small>PR #352</small>
+
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Dedalus Labs Hollywood -->
+      <div class="col-md-10 mb-4" data-aos="fade-down">
+        <div class="experience-card">
+
+          <h5 class="mb-2">
+            Open Source Contributor &amp; Code Reviewer -
+            <span style="color: rgb(157, 52, 255);">Dedalus Labs Hollywood</span>
+          </h5>
+
+          <p class="text-muted mb-3">
+            PR #82 (Merged)
+          </p>
+
+          <p>
+            Contributed linting and dependency validation rules for
+            <strong>GitHub Actions</strong> and participated in pull request reviews.
+          </p>
+
+          <ul class="exp-list">
+            <li>Implemented a no-unnecessary-needs lint rule for GitHub Actions with dependency validation, diagnostics, and tests.</li>
+            <li>Participated as an open-source code reviewer for repository pull requests.</li>
+          </ul>
+
+          <div style="margin-top: 20px;">
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/dedalus-labs/hollywood"
+              style="text-decoration: none; display: inline-block; text-align: center; margin-right: 30px;">
+
+              <i class="fab fa-github" style="font-size: 34px;"></i><br>
+              <small>GitHub</small>
+
+            </a>
+
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/dedalus-labs/hollywood/pull/82"
+              style="text-decoration: none; display: inline-block; text-align: center;">
+
+              <i class="fas fa-code-branch" style="font-size: 34px;"></i><br>
+              <small>PR #82</small>
+
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- resilient-queue -->
       <div class="col-md-10" data-aos="fade-down">
         <div class="experience-card">
 
@@ -708,47 +872,56 @@
           </h5>
 
           <p class="text-muted mb-3">
-            Published on npm • 2000+ Downloads
+            Published on npm • 2000+ Downloads • XERJ Corpus Hub
           </p>
 
           <p>
-            A lightweight <strong>Redis-backed job queue library</strong> for
-            Node.js focused on reliability and production-ready background
-            processing.
+            A lightweight, production-grade <strong>Redis-backed job queue library</strong> for
+            Node.js focused on reliability, TypeScript-friendly ergonomics, and high-throughput
+            background processing.
           </p>
 
           <ul class="exp-list">
-            <li>Published and maintained an npm package used by the community.</li>
-            <li>Implemented retry orchestration, Dead Letter Queue (DLQ), idempotency, and graceful shutdown.</li>
-            <li>Built using Redis BLPOP for efficient asynchronous job processing.</li>
-            <li>Managed semantic versioning, documentation, and open-source releases.</li>
+            <li>Supports durable retries, Dead Letter Queue (DLQ), idempotency, delayed jobs, concurrency, progress tracking, and distributed worker coordination.</li>
+            <li>Recovers stalled work and protects jobs from crashes using a Redis-backed architecture with priorities, batching, rate limiting, scheduled tasks, and cancellation.</li>
+            <li>Framework-agnostic and TypeScript-friendly with a minimal API, semantic versioning, documentation, and open-source releases.</li>
+            <li>Selected for the XERJ Corpus Hub as a worked code example for AI coding agents.</li>
           </ul>
 
           <div style="margin-top: 20px;">
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://github.com/bhusareMayur/resilient-queue"
+              style="text-decoration: none; display: inline-block; text-align: center; margin-right: 30px;">
 
-  <a
-    target="_blank"
-    rel="noopener"
-    href="https://github.com/bhusareMayur/resilient-queue.git"
-    style="text-decoration: none; display: inline-block; text-align: center; margin-right: 30px;">
+              <i class="fab fa-github" style="font-size: 34px;"></i><br>
+              <small>GitHub</small>
 
-    <i class="fab fa-github" style="font-size: 34px;"></i><br>
-    <small>GitHub</small>
+            </a>
 
-  </a>
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://www.npmjs.com/package/@mayurbhusare/resilient-queue"
+              style="text-decoration: none; display: inline-block; text-align: center; margin-right: 30px;">
 
-  <a
-    target="_blank"
-    rel="noopener"
-    href="https://www.npmjs.com/package/@mayurbhusare/resilient-queue"
-    style="text-decoration: none; display: inline-block; text-align: center;">
+              <i class="fab fa-npm" style="font-size: 34px; color: #CB3837;"></i><br>
+              <small>npm</small>
 
-    <i class="fab fa-npm" style="font-size: 34px; color: #CB3837;"></i><br>
-    <small>npm</small>
+            </a>
 
-  </a>
+            <a
+              target="_blank"
+              rel="noopener"
+              href="https://hub.xerj.org/contributors/bhusareMayur"
+              style="text-decoration: none; display: inline-block; text-align: center;">
 
-</div>
+              <i class="fas fa-external-link-alt" style="font-size: 34px;"></i><br>
+              <small>XERJ Hub</small>
+
+            </a>
+          </div>
 
         </div>
       </div>
